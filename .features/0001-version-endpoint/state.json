@@ -1,0 +1,78 @@
+{
+  "feature": "0001-version-endpoint",
+  "feature_id": "0001-version-endpoint",
+  "feature_path": "0001-version-endpoint",
+  "feature_dir": ".features/0001-version-endpoint",
+  "feature_group": null,
+  "phase": "brief",
+  "raw_phase": "brief",
+  "effective_phase": "brief",
+  "execution_phase": "brief",
+  "profile": "full",
+  "autonomous": true,
+  "description": {
+    "short": "GET /version returns the service version",
+    "long": null,
+    "short_source": "brief.short_description",
+    "long_source": null
+  },
+  "tasks": {
+    "completed": 0,
+    "in_progress": 0,
+    "pending": 0,
+    "blocked": 0,
+    "total": 0,
+    "ready_tasks": 0,
+    "blocked_tasks": 0
+  },
+  "task_source": {
+    "mode": "none",
+    "tasks_file": null,
+    "work_packages": []
+  },
+  "work_packages": [],
+  "current_task": {
+    "id": null,
+    "heading": null,
+    "phase": null,
+    "implements": null,
+    "verification_cmd": null,
+    "work_package": null,
+    "work_package_path": null,
+    "tasks_file": null,
+    "display_ref": null
+  },
+  "artifact_map": {
+    "brief": true,
+    "spec": false,
+    "research": false,
+    "plan": false,
+    "tasks": false,
+    "review": false,
+    "scratchpad": true,
+    "continuity": true,
+    "knowledge": true
+  },
+  "continuity_state": "empty",
+  "knowledge_state": "empty",
+  "continuity_bytes": 35,
+  "knowledge_entries": 0,
+  "has_summary": false,
+  "has_summary_compact": false,
+  "scratchpad_path": ".features/0001-version-endpoint/scratchpad.md",
+  "confidence": {
+    "score": 0,
+    "verdict": "pending"
+  },
+  "review": {
+    "verdict": "pending",
+    "verdict_source": null,
+    "evidence_status": null,
+    "adjudicated_at": null
+  },
+  "trace": {
+    "present": false,
+    "suspect_artifacts": 0,
+    "suspect_ids": []
+  }
+}

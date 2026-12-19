@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.features/.active.log
+.features/*/customization.yaml
+.features/**/customization.yaml
+.features/.epic-state.json
+.features/*/changes.log
+.features/**/changes.log
+.features/*/summary.md
+.features/**/summary.md
+.features/*/summary-compact.md
+.features/**/summary-compact.md
+# SDD plugin content installed by `sdd setup` (PTA-internal) — never commit it
+# to this PUBLIC repo; the factory re-installs it in its clone on onboarding.
+.claude/
+CLAUDE.md
