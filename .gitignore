@@ -15,3 +15,5 @@ __pycache__/
 # to this PUBLIC repo; the factory re-installs it in its clone on onboarding.
 .claude/
 CLAUDE.md
+dancer.db*
+.solveig/

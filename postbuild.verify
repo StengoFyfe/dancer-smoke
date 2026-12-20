@@ -1,0 +1,30 @@
+{
+  "go_module_root": "",
+  "wait_for_listening_s": 0,
+  "budget_usd": 0,
+  "max_reimplement_cycles": 0,
+  "checks": [
+    {
+      "id": "python-test",
+      "run": "python3 -m pytest",
+      "workdir": "",
+      "os": "",
+      "host_required": false,
+      "timeout_s": 0,
+      "flake_rerun": false,
+      "pre": null,
+      "post": null
+    },
+    {
+      "id": "e2e",
+      "run": "true",
+      "workdir": "",
+      "os": "",
+      "host_required": true,
+      "timeout_s": 0,
+      "flake_rerun": false,
+      "pre": null,
+      "post": null
+    }
+  ]
+}
