@@ -24,6 +24,8 @@ tags: []
 ## Observations
 
 - [2026-12-19] Feature initialized — entering Brief phase
+- [2026-12-20] Research: re-verified the draft facts against app/main.py, pyproject.toml, tests/test_main.py and added line citations. New: `call()` drops headers (AC-003 needs header capture); `importlib.metadata` cannot be used because the package is not installed. Baseline pytest: 2 passed.
+- [2026-12-20] `sdd advise research` printed "No findings", but its `claude -p` subprocess failed, so the rubric did not actually run.
 
 ## Progress Notes
 

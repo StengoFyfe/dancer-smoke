@@ -41,19 +41,21 @@ GET /version returns the service version
 <!-- SDD-AUTO-START -->
 ### Done
 
-<!-- Completed milestones and tasks -->
+- Phase: plan
+- Tasks: 0 completed, 0 in-progress, 0 pending, 0 blocked
+- No completed tasks yet.
 
 ### Now
 
-<!-- Currently active work -->
+- Current task: none
 
 ### Next
 
-<!-- Upcoming work items -->
+- No pending tasks.
 
 ### Working Set
 
-<!-- Files, artifacts, and resources actively being used -->
+- None listed.
 <!-- SDD-AUTO-END -->
 
 ## Open Questions
@@ -81,3 +83,29 @@ GET /version returns the service version
 ### Active Scope Boundary
 
 <!-- What is intentionally in scope for the current task and what is explicitly out -->
+
+## Session End (2026-12-20T06:13:06)
+
+- Reason: other
+- Phase: plan
+- Current task: none
+- Tasks: 0 completed, 0 in-progress, 0 pending, 0 blocked
+
+### Recent Observations
+
+- [2026-12-19] Feature initialized — entering Brief phase
+- [2026-12-20] Research: re-verified the draft facts against app/main.py, pyproject.toml, tests/test_main.py and added line citations. New: `call()` drops headers (AC-003 needs header capture); `importlib.metadata` cannot be used because the package is not installed. Baseline pytest: 2 passed.
+- [2026-12-20] `sdd advise research` printed "No findings", but its `claude -p` subprocess failed, so the rubric did not actually run.
+
+## Session End (2026-12-20T06:13:06)
+
+- Reason: other
+- Phase: plan
+- Current task: none
+- Tasks: 0 completed, 0 in-progress, 0 pending, 0 blocked
+
+### Recent Observations
+
+- [2026-12-19] Feature initialized — entering Brief phase
+- [2026-12-20] Research: re-verified the draft facts against app/main.py, pyproject.toml, tests/test_main.py and added line citations. New: `call()` drops headers (AC-003 needs header capture); `importlib.metadata` cannot be used because the package is not installed. Baseline pytest: 2 passed.
+- [2026-12-20] `sdd advise research` printed "No findings", but its `claude -p` subprocess failed, so the rubric did not actually run.

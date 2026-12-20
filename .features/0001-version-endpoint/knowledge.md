@@ -29,3 +29,4 @@ tags: []
 ## Entries
 
 <!-- K-001: [durable fact] — graduated from scratchpad observations; not task status -->
+- K-001: dancer-smoke is never pip-installed (tests use `pythonpath = ["."]`), so `importlib.metadata.version("dancer-smoke")` raises PackageNotFoundError; read `pyproject.toml` via `tomllib`, resolved relative to the module file.
