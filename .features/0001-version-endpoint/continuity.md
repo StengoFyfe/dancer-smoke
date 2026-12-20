@@ -7,9 +7,9 @@ schema_version: 2
 # status: active | completed | abandoned | superseded
 # Detection treats completed/abandoned/superseded as inactive — set explicitly
 # when a feature is replaced (add `superseded_by:`) or dropped.
-status: active
+status: completed
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-20
 related:
   brief: BRIEF-0001
   spec: SPEC-0001
@@ -30,20 +30,21 @@ GET /version returns the service version
 
 ## Constraints / Assumptions
 
-<!-- Non-negotiables and working assumptions for this feature -->
+- Stdlib only; tests run with plain `python3 -m pytest`; version single-sourced in pyproject.toml.
 
 ## Key Decisions
 
-<!-- Architectural and design decisions made so far -->
+- AD-001 version read once at import; AD-002 module-relative path; AD-003 no method check; AD-004 Content-Type test captures headers locally (call() untouched).
 
 ## State
 
 <!-- SDD-AUTO-START -->
 ### Done
 
-- Phase: plan
-- Tasks: 0 completed, 0 in-progress, 0 pending, 0 blocked
-- No completed tasks yet.
+- Phase: review
+- Tasks: 2 completed, 0 in-progress, 0 pending, 0 blocked
+- T-001: Serve `GET /version` from pyproject.toml
+- T-002: Full-suite regression gate
 
 ### Now
 
@@ -74,7 +75,7 @@ GET /version returns the service version
 
 ### Current Blocker
 
-<!-- The concrete blocker preventing progress right now, if any -->
+- Review verdict pending the sdd-quality-reviewer result (spec reviewer: PASS, no findings).
 
 ### Next Verification Target
 

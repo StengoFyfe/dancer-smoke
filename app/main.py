@@ -6,6 +6,8 @@ the factory's python gate runs `python3 -m pytest` without installing anything.
 """
 
 import json
+import tomllib
+from pathlib import Path
 from wsgiref.simple_server import make_server
 
 
@@ -15,10 +17,16 @@ def _json(start_response, status, payload):
     return [body]
 
 
+with open(Path(__file__).resolve().parent.parent / "pyproject.toml", "rb") as f:
+    VERSION = tomllib.load(f)["project"]["version"]
+
+
 def app(environ, start_response):
     path = environ.get("PATH_INFO", "/")
     if path == "/healthz":
         return _json(start_response, "200 OK", {"status": "ok"})
+    if path == "/version":
+        return _json(start_response, "200 OK", {"name": "dancer-smoke", "version": VERSION})
     return _json(start_response, "404 Not Found", {"error": "not found"})
 
 

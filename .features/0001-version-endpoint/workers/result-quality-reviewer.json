@@ -1,0 +1,10 @@
+{"schema_version":"sdd-result-v1","dispatch_id":null,"role":"quality-reviewer","reported_role":"code-quality-reviewer","agent_type":"sdd:sdd-quality-reviewer","feature":"0001-version-endpoint","status":"PASS","recorded_by":"controller (SubagentStop did not persist; transcribed from the reviewer's Machine Result Record)","recorded_at":"2026-12-20",
+"findings":[
+{"id":"CQ-001","severity":"minor","file":"tests/test_main.py","line":"27-32","summary":"Tests cannot catch a hard-coded version literal (FR-002); mutation to literal \"0.1.0\" kept 4/4 passing","fix":"monkeypatch VERSION to a sentinel and assert /version returns it"},
+{"id":"CQ-002","severity":"minor","file":"app/main.py","line":"20","summary":"Module-level 'with open(...) as f' leaves stray attribute app.main.f","fix":"single-expression tomllib.loads(Path(...).read_text())"}],
+"requirements_checked":[
+{"id":"FR-001","status":"pass","evidence":"app/main.py:28-29"},
+{"id":"FR-002","status":"pass","evidence":"app/main.py:20-21; grep shows no 0.1.0 in app/ or tests/"},
+{"id":"FR-003","status":"pass","evidence":"app/main.py:16; tests/test_main.py:44"},
+{"id":"FR-004","status":"pass","evidence":"git diff: /healthz, 404, call(), existing tests unchanged"},
+{"id":"AC-004","status":"pass","evidence":"python3 -m pytest -q -> 4 passed"}]}

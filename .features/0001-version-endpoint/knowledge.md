@@ -30,3 +30,5 @@ tags: []
 
 <!-- K-001: [durable fact] — graduated from scratchpad observations; not task status -->
 - K-001: dancer-smoke is never pip-installed (tests use `pythonpath = ["."]`), so `importlib.metadata.version("dancer-smoke")` raises PackageNotFoundError; read `pyproject.toml` via `tomllib`, resolved relative to the module file.
+- K-002: Every response in `app/main.py` (including the 404 fallback) goes through `_json()`, so a test asserting only `Content-Type: application/json` passes even when the route is missing; pair header assertions with a status assertion.
+- K-003: In this environment, reviewers dispatched as `sdd:sdd-spec-reviewer` / `sdd:sdd-quality-reviewer` did not get their results persisted by SubagentStop; the stop gate looks for `.features/<id>/workers/result-*.json` with `role` `spec-reviewer` and `quality-reviewer`. Check that ledger after dispatch.
