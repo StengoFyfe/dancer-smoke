@@ -4,17 +4,17 @@
   "feature_path": "0001-version-endpoint",
   "feature_dir": ".features/0001-version-endpoint",
   "feature_group": null,
-  "phase": "brief",
-  "raw_phase": "brief",
-  "effective_phase": "brief",
-  "execution_phase": "brief",
+  "phase": "research",
+  "raw_phase": "research",
+  "effective_phase": "research",
+  "execution_phase": "research",
   "profile": "full",
   "autonomous": true,
   "description": {
     "short": "GET /version returns the service version",
-    "long": null,
+    "long": "The service gets a read-only `/version` endpoint that reports which version of\ndancer-smoke is running, taken from the single version source the project\nalready has (`pyproject.toml`).",
     "short_source": "brief.short_description",
-    "long_source": null
+    "long_source": "brief.long_description"
   },
   "tasks": {
     "completed": 0,
@@ -44,8 +44,8 @@
   },
   "artifact_map": {
     "brief": true,
-    "spec": false,
-    "research": false,
+    "spec": true,
+    "research": true,
     "plan": false,
     "tasks": false,
     "review": false,
@@ -61,8 +61,8 @@
   "has_summary_compact": false,
   "scratchpad_path": ".features/0001-version-endpoint/scratchpad.md",
   "confidence": {
-    "score": 0,
-    "verdict": "pending"
+    "score": 95,
+    "verdict": "GO"
   },
   "review": {
     "verdict": "pending",
